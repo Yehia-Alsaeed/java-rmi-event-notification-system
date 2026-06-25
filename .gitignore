@@ -1,0 +1,35 @@
+# Java and NetBeans build output
+build/
+dist/
+out/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# NetBeans local machine settings
+nbproject/private/
+
+# Local compile helper files
+sources.txt
+
+# Reports, submissions, and archives
+*.pdf
+*.docx
+*.pptx
+*.zip
+*.rar
+*.7z
+
+# Logs and crash files
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
