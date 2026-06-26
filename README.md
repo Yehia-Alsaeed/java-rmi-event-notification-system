@@ -48,6 +48,7 @@ src/
 nbproject/                    NetBeans project metadata
 build.xml                     Ant/NetBeans build entry point
 manifest.mf                   JAR manifest
+scripts/                      PowerShell helpers for local demos
 ```
 
 ## Key Classes
@@ -98,6 +99,30 @@ java -cp out subscriber.Subscriber1
 java -cp out subscriber.Subscriber2
 java -cp out subscriber.Subscriber3
 ```
+
+## Demo Scripts
+
+The `scripts/` folder includes PowerShell launchers that compile the project into the ignored `out/` directory before starting each process.
+
+Start the service:
+
+```powershell
+.\scripts\run-service.ps1
+```
+
+Start a publisher client:
+
+```powershell
+.\scripts\run-publisher.ps1 -Publisher 1
+```
+
+Start a subscriber client:
+
+```powershell
+.\scripts\run-subscriber.ps1 -Subscriber 1
+```
+
+Use `-Publisher 2`, `-Publisher 3`, `-Subscriber 2`, or `-Subscriber 3` to open the other client variants. If the project is already compiled, pass `-SkipBuild` to launch without recompiling.
 
 ## Typical Demo Flow
 
